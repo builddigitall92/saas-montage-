@@ -1,0 +1,5 @@
+{
+  "name": "AutoEdit",
+  "description": "A minimalist, automated video editing SaaS using AI to transform raw footage into polished content.",
+  "requestFramePermissions": []
+}
